@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Growthpath International Primary School, Lugbe Abuja – Creche, Nursery and Primary education in a nurturing environment.">
+    <meta name="keywords" content="School in Lugbe Abuja, Creche, Nursery, Primary School">
+    <meta name="author" content="Growthpath International Primary School">
+
+    <title>Growthpath International Primary School | Lugbe Abuja</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-container">
+        <img src="images/logo.png" alt="Growthpath School Logo" class="logo">
+        <nav>
+            <div class="hamburger" id="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="school-name">
+            Growthpath International Primary School
+        </h1>
+    </div>
+</section>
+
+<section id="about" class="section about">
+    <div class="container">
+        <h2>About Our School</h2>
+        <p>
+            Growthpath International Primary School is a nurturing learning community in Lugbe, Abuja, dedicated to building strong academic foundations, character development, and lifelong curiosity in children.
+        </p>
+    </div>
+</section>
+
+<section id="programs" class="section programs-section">
+    <div class="container">
+        <h2>Our Programs</h2>
+        <div class="programs">
+            <div class="program-card">
+                <img src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c" alt="Creche">
+                <h3>Creche</h3>
+                <p>Safe, caring early‑years support focused on comfort and discovery.</p>
+            </div>
+            <div class="program-card">
+                <img src="images/nursery.jpeg" alt="Nursery">
+                <h3>Nursery</h3>
+                <p>Play‑based learning that nurtures creativity and social development.</p>
+            </div>
+            <div class="program-card">
+                <img src="images/primary.jpeg" alt="Primary">
+                <h3>Primary</h3>
+                <p>Strong academic grounding with leadership and moral values.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="admissions" class="section admissions">
+    <div class="container">
+        <h2>Admissions</h2>
+        <p>Complete the form below to begin the enrollment process.</p>
+
+        <form id="contactForm" class="enroll-form">
+            <input type="text" placeholder="Parent / Guardian Name" required>
+            <input type="text" placeholder="Child's Name" required>
+            <select required>
+                <option value="">Select Class Level</option>
+                <option>Creche</option>
+                <option>Nursery</option>
+                <option>Primary</option>
+            </select>
+            <input type="tel" placeholder="Phone Number" required>
+            <button type="submit" class="btn">Submit Enrollment</button>
+        </form>
+    </div>
+</section>
+
+<section id="contact" class="section contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p><strong>Location:</strong> Lugbe, Abuja</p>
+        <p><strong>Phone:</strong> +234 707 9097 236,  +234 708 9137 922</p>
+        <p><strong>Email:</strong> growthpathinernaltionalschool@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Growthpath International Primary School. All Rights Reserved.</p>
+</footer>
+
+<div id="popup" class="popup-overlay">
+    <div class="popup-box">
+        <h3>Enrollment Submitted</h3>
+        <p>Your response has been saved. Please contact the school to complete the enrollment process.</p>
+        <button id="closePopup" class="btn">Okay</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
